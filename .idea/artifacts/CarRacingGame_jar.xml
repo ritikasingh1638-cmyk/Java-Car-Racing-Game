@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="CarRacingGame:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/CarRacingGame_jar</output-path>
+    <root id="archive" name="CarRacingGame.jar">
+      <element id="module-output" name="CarRacingGame" />
+    </root>
+  </artifact>
+</component>
